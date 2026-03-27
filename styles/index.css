@@ -1,0 +1,37 @@
+:root{
+    --secondary-color:#6f23ff;
+    --primary-color:#3B396E;
+}
+
+section{
+    margin:0;
+}
+
+section> div> div{
+    font-family:'domine',sans-serif;
+    font-size:50px;
+
+}
+section>div>p{
+    font-family:'montserrat',sans-serif;
+    font-size: 27px;
+}
+section > div >  .firstCard{
+    background-color:var(--primary-color);
+    font-size:12px;
+
+}
+
+section > div > .secondCard {
+    background-color: var(--secondary-color);
+    font-size:12px;
+}
+.title{
+color:var(--primary-color);
+}
+
+
+
+
+
+
